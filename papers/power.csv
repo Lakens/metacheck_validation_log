@@ -1,0 +1,782 @@
+module,collection,journal_or_source,paper_id
+power,animcog,Animal Cognition,animcog.s10071-024-01869-3
+power,animcog,Animal Cognition,animcog.s10071-024-01870-w
+power,animcog,Animal Cognition,animcog.s10071-025-01943-4
+power,animcog,Animal Cognition,animcog.s10071-025-01962-1
+power,animcog,Animal Cognition,animcog.s10071-025-01997-4
+power,animcog,Animal Cognition,animcog.s10071-025-02041-1
+power,animcog,Animal Cognition,animcog.s10071-026-02096-8
+power,collabra,Collabra: Psychology,collabra.102
+power,collabra,Collabra: Psychology,collabra.109
+power,collabra,Collabra: Psychology,collabra.117
+power,collabra,Collabra: Psychology,collabra.117094
+power,collabra,Collabra: Psychology,collabra.117347
+power,collabra,Collabra: Psychology,collabra.117689
+power,collabra,Collabra: Psychology,collabra.118806
+power,collabra,Collabra: Psychology,collabra.121383
+power,collabra,Collabra: Psychology,collabra.121385
+power,collabra,Collabra: Psychology,collabra.121387
+power,collabra,Collabra: Psychology,collabra.121431
+power,collabra,Collabra: Psychology,collabra.122515
+power,collabra,Collabra: Psychology,collabra.122519
+power,collabra,Collabra: Psychology,collabra.124471
+power,collabra,Collabra: Psychology,collabra.124766
+power,collabra,Collabra: Psychology,collabra.125126
+power,collabra,Collabra: Psychology,collabra.125202
+power,collabra,Collabra: Psychology,collabra.125685
+power,collabra,Collabra: Psychology,collabra.126
+power,collabra,Collabra: Psychology,collabra.126223
+power,collabra,Collabra: Psychology,collabra.126226
+power,collabra,Collabra: Psychology,collabra.126229
+power,collabra,Collabra: Psychology,collabra.127416
+power,collabra,Collabra: Psychology,collabra.127729
+power,collabra,Collabra: Psychology,collabra.128463
+power,collabra,Collabra: Psychology,collabra.128514
+power,collabra,Collabra: Psychology,collabra.129192
+power,collabra,Collabra: Psychology,collabra.129475
+power,collabra,Collabra: Psychology,collabra.130079
+power,collabra,Collabra: Psychology,collabra.130896
+power,collabra,Collabra: Psychology,collabra.132410
+power,collabra,Collabra: Psychology,collabra.133234
+power,collabra,Collabra: Psychology,collabra.133671
+power,collabra,Collabra: Psychology,collabra.133914
+power,collabra,Collabra: Psychology,collabra.134
+power,collabra,Collabra: Psychology,collabra.136881
+power,collabra,Collabra: Psychology,collabra.136883
+power,collabra,Collabra: Psychology,collabra.142730
+power,collabra,Collabra: Psychology,collabra.143214
+power,collabra,Collabra: Psychology,collabra.143711
+power,collabra,Collabra: Psychology,collabra.143778
+power,collabra,Collabra: Psychology,collabra.146223
+power,collabra,Collabra: Psychology,collabra.147250
+power,collabra,Collabra: Psychology,collabra.147305
+power,collabra,Collabra: Psychology,collabra.147339
+power,collabra,Collabra: Psychology,collabra.147496
+power,collabra,Collabra: Psychology,collabra.147545
+power,collabra,Collabra: Psychology,collabra.147548
+power,collabra,Collabra: Psychology,collabra.153
+power,collabra,Collabra: Psychology,collabra.155619
+power,collabra,Collabra: Psychology,collabra.155850
+power,collabra,Collabra: Psychology,collabra.155963
+power,collabra,Collabra: Psychology,collabra.158212
+power,collabra,Collabra: Psychology,collabra.158603
+power,collabra,Collabra: Psychology,collabra.159918
+power,collabra,Collabra: Psychology,collabra.160129
+power,collabra,Collabra: Psychology,collabra.160206
+power,collabra,Collabra: Psychology,collabra.161214
+power,collabra,Collabra: Psychology,collabra.162296
+power,collabra,Collabra: Psychology,collabra.165
+power,collabra,Collabra: Psychology,collabra.172
+power,collabra,Collabra: Psychology,collabra.186
+power,collabra,Collabra: Psychology,collabra.18733
+power,collabra,Collabra: Psychology,collabra.192
+power,collabra,Collabra: Psychology,collabra.19525
+power,collabra,Collabra: Psychology,collabra.202
+power,collabra,Collabra: Psychology,collabra.203
+power,collabra,Collabra: Psychology,collabra.21192
+power,collabra,Collabra: Psychology,collabra.213
+power,collabra,Collabra: Psychology,collabra.216
+power,collabra,Collabra: Psychology,collabra.21939
+power,collabra,Collabra: Psychology,collabra.227
+power,collabra,Collabra: Psychology,collabra.24087
+power,collabra,Collabra: Psychology,collabra.24386
+power,collabra,Collabra: Psychology,collabra.24404
+power,collabra,Collabra: Psychology,collabra.24451
+power,collabra,Collabra: Psychology,collabra.253
+power,collabra,Collabra: Psychology,collabra.260
+power,collabra,Collabra: Psychology,collabra.262
+power,collabra,Collabra: Psychology,collabra.271
+power,collabra,Collabra: Psychology,collabra.27242
+power,collabra,Collabra: Psychology,collabra.277
+power,collabra,Collabra: Psychology,collabra.28202
+power,collabra,Collabra: Psychology,collabra.28250
+power,collabra,Collabra: Psychology,collabra.294
+power,collabra,Collabra: Psychology,collabra.29766
+power,collabra,Collabra: Psychology,collabra.29935
+power,collabra,Collabra: Psychology,collabra.30137
+power,collabra,Collabra: Psychology,collabra.303
+power,collabra,Collabra: Psychology,collabra.310
+power,collabra,Collabra: Psychology,collabra.31051
+power,collabra,Collabra: Psychology,collabra.31055
+power,collabra,Collabra: Psychology,collabra.31629
+power,collabra,Collabra: Psychology,collabra.321
+power,collabra,Collabra: Psychology,collabra.32642
+power,collabra,Collabra: Psychology,collabra.33136
+power,collabra,Collabra: Psychology,collabra.33145
+power,collabra,Collabra: Psychology,collabra.33267
+power,collabra,Collabra: Psychology,collabra.33631
+power,collabra,Collabra: Psychology,collabra.33941
+power,collabra,Collabra: Psychology,collabra.33956
+power,collabra,Collabra: Psychology,collabra.36330
+power,collabra,Collabra: Psychology,collabra.365
+power,collabra,Collabra: Psychology,collabra.37458
+power,collabra,Collabra: Psychology,collabra.38037
+power,collabra,Collabra: Psychology,collabra.38599
+power,collabra,Collabra: Psychology,collabra.48
+power,collabra,Collabra: Psychology,collabra.57704
+power,collabra,Collabra: Psychology,collabra.67908
+power,collabra,Collabra: Psychology,collabra.68050
+power,collabra,Collabra: Psychology,collabra.71
+power,collabra,Collabra: Psychology,collabra.72
+power,collabra,Collabra: Psychology,collabra.73052
+power,collabra,Collabra: Psychology,collabra.73637
+power,collabra,Collabra: Psychology,collabra.74785
+power,collabra,Collabra: Psychology,collabra.75220
+power,collabra,Collabra: Psychology,collabra.77608
+power,collabra,Collabra: Psychology,collabra.77870
+power,collabra,Collabra: Psychology,collabra.84918
+power,collabra,Collabra: Psychology,collabra.87458
+power,collabra,Collabra: Psychology,collabra.88337
+power,collabra,Collabra: Psychology,collabra.89171
+power,collabra,Collabra: Psychology,collabra.89933
+power,collabra,Collabra: Psychology,collabra.90195
+power,collabra,Collabra: Psychology,collabra.90219
+power,collabra,Collabra: Psychology,collabra.92328
+power,collabra,Collabra: Psychology,collabra.92949
+power,collabra,Collabra: Psychology,collabra.98755
+power,ecoevorxiv,EcoEvoRxiv (preprints),15869_v1
+power,ecoevorxiv,EcoEvoRxiv (preprints),15871_v1
+power,ecoevorxiv,EcoEvoRxiv (preprints),16321_v1
+power,ecoevorxiv,EcoEvoRxiv (preprints),16457_v1
+power,ecoevorxiv,EcoEvoRxiv (preprints),16622_v1
+power,edarxiv,EdArXiv (preprints),bs7ve_v4
+power,edarxiv,EdArXiv (preprints),e8fs4_v1
+power,edarxiv,EdArXiv (preprints),et2vp_v1
+power,edarxiv,EdArXiv (preprints),gt3sw_v1
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1002_ana_25700
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1002_cpz1_719
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1002_dys_1704
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1002_hbm_24784
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1002_jnr_24846
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1002_mrm_30078
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1002_mrm_30584
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1007_s00401_022_02441_4
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1007_s10508_021_02168_5
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1007_s10508_022_02375_8
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1007_s10803_021_04994_x
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1007_s12369_023_00981_7
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1007_s12369_024_01207_0
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_appet_2024_107506
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_bas_2024_102860
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_celrep_2020_107536
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_chbr_2021_100056
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_crneur_2021_100014
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_crneur_2021_100022
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_foodqual_2021_104403
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_jml_2021_104247
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_mri_2025_110361
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_nbd_2023_106151
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_neuroimage_2021_118192
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_neuroimage_2022_119203
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_neuroimage_2024_120636
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_neuropsychologia_2021_107755
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_neuropsychologia_2021_107863
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_neuropsychologia_2021_108070
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_xpro_2022_101435
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1016_j_xpro_2025_103622
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1017_jdm_2023_22
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1038_s41467_022_31407_z
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1038_s41467_026_72444_2
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1038_s41586_020_2265_1
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1038_s41598_025_89257_w
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1038_s41684_026_01788_5
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1038_s42003_024_06083_y
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1073_pnas_2114171118
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1080_02699931_2022_2054781
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1080_23743603_2025_2507434
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1093_braincomms_fcad326
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1093_braincomms_fcae220
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1093_braincomms_fcae363
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1093_braincomms_fcaf162
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1093_cercor_bhac502
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1093_sleep_zsaa247
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1093_sleep_zsad119
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1109_TCSVT_2025_3538604
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1111_ejn_15018
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1111_ejn_15166
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1111_psyp_14525
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1136_bmjno_2024_000768
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1145_3807942
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1161_STROKEAHA_120_031827
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1167_jov_26_2_13
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1172_jci_insight_141159
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1177_02698811251375104
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1177_15423166231179239
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1177_25152459231202724
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1371_journal_pbio_3000895
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1371_journal_pone_0292695
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1371_journal_pone_0320233
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1523_ENEURO_0339_25_2025
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_1523_JNEUROSCI_0861_21_2022
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_15626_MP_2019_2058
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_15626_MP_2021_3078
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_31234_osf_io_wbme7
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_3389_fphy_2021_701330
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_3389_fpsyt_2023_1084384
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_3390_app11135850
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_3390_cells11081356
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_3758_s13423_024_02454_y
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_5334_JOC_161
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_7554_eLife_62461
+power,glasgow_spn,"University of Glasgow, School of Psychology and Neuroscience (papers of its researchers)",10_7554_elife_78109
+power,jsportsci,Journal of Sports Sciences,2024.2327874
+power,jsportsci,Journal of Sports Sciences,2024.2329846
+power,jsportsci,Journal of Sports Sciences,2024.2345415
+power,jsportsci,Journal of Sports Sciences,2024.2348906
+power,jsportsci,Journal of Sports Sciences,2024.2353402
+power,jsportsci,Journal of Sports Sciences,2024.2356439
+power,jsportsci,Journal of Sports Sciences,2024.2358291
+power,jsportsci,Journal of Sports Sciences,2024.2363679
+power,jsportsci,Journal of Sports Sciences,2024.2364137
+power,jsportsci,Journal of Sports Sciences,2024.2367365
+power,jsportsci,Journal of Sports Sciences,2024.2379699
+power,jsportsci,Journal of Sports Sciences,2024.2382561
+power,jsportsci,Journal of Sports Sciences,2024.2386207
+power,jsportsci,Journal of Sports Sciences,2024.2387969
+power,jsportsci,Journal of Sports Sciences,2024.2394745
+power,jsportsci,Journal of Sports Sciences,2024.2402163
+power,jsportsci,Journal of Sports Sciences,2024.2404777
+power,jsportsci,Journal of Sports Sciences,2024.2413327
+power,jsportsci,Journal of Sports Sciences,2024.2419221
+power,jsportsci,Journal of Sports Sciences,2024.2421663
+power,jsportsci,Journal of Sports Sciences,2024.2422735
+power,jsportsci,Journal of Sports Sciences,2024.2425907
+power,jsportsci,Journal of Sports Sciences,2024.2426903
+power,jsportsci,Journal of Sports Sciences,2024.2430875
+power,jsportsci,Journal of Sports Sciences,2024.2448358
+power,jsportsci,Journal of Sports Sciences,2025.2453337
+power,jsportsci,Journal of Sports Sciences,2025.2453347
+power,jsportsci,Journal of Sports Sciences,2025.2456384
+power,jsportsci,Journal of Sports Sciences,2025.2460891
+power,jsportsci,Journal of Sports Sciences,2025.2461939
+power,jsportsci,Journal of Sports Sciences,2025.2467564
+power,jsportsci,Journal of Sports Sciences,2025.2477863
+power,jsportsci,Journal of Sports Sciences,2025.2481346
+power,jsportsci,Journal of Sports Sciences,2025.2486795
+power,jsportsci,Journal of Sports Sciences,2025.2486871
+power,jsportsci,Journal of Sports Sciences,2025.2489863
+power,jsportsci,Journal of Sports Sciences,2025.2493010
+power,jsportsci,Journal of Sports Sciences,2025.2497678
+power,jsportsci,Journal of Sports Sciences,2025.2502894
+power,jsportsci,Journal of Sports Sciences,2025.2505380
+power,jsportsci,Journal of Sports Sciences,2025.2513163
+power,jsportsci,Journal of Sports Sciences,2025.2521593
+power,jsportsci,Journal of Sports Sciences,2025.2526294
+power,jsportsci,Journal of Sports Sciences,2025.2527436
+power,jsportsci,Journal of Sports Sciences,2025.2528670
+power,jsportsci,Journal of Sports Sciences,2025.2529031
+power,jsportsci,Journal of Sports Sciences,2025.2533037
+power,jsportsci,Journal of Sports Sciences,2025.2533043
+power,jsportsci,Journal of Sports Sciences,2025.2536426
+power,jsportsci,Journal of Sports Sciences,2025.2555111
+power,jsportsci,Journal of Sports Sciences,2025.2567780
+power,jsportsci,Journal of Sports Sciences,2025.2567786
+power,jsportsci,Journal of Sports Sciences,2025.2567805
+power,jsportsci,Journal of Sports Sciences,2025.2571841
+power,jsportsci,Journal of Sports Sciences,2025.2571842
+power,jsportsci,Journal of Sports Sciences,2025.2573575
+power,jsportsci,Journal of Sports Sciences,2025.2574192
+power,jsportsci,Journal of Sports Sciences,2025.2577034
+power,jsportsci,Journal of Sports Sciences,2025.2580838
+power,jsportsci,Journal of Sports Sciences,2025.2580845
+power,jsportsci,Journal of Sports Sciences,2025.2598156
+power,jsportsci,Journal of Sports Sciences,2025.2600805
+power,jsportsci,Journal of Sports Sciences,2025.2605838
+power,jsportsci,Journal of Sports Sciences,2025.2609026
+power,jsportsci,Journal of Sports Sciences,2026.2632498
+power,jsportsci,Journal of Sports Sciences,2026.2632508
+power,jsportsci,Journal of Sports Sciences,2026.2637043
+power,jsportsci,Journal of Sports Sciences,2026.2637051
+power,jsportsci,Journal of Sports Sciences,2026.2645490
+power,jsportsci,Journal of Sports Sciences,2026.2652730
+power,jsportsci,Journal of Sports Sciences,2026.2673235
+power,jsportsci,Journal of Sports Sciences,2026.2673477
+power,jsportsci,Journal of Sports Sciences,2026.2681374
+power,jsportsci,Journal of Sports Sciences,2026.2689276
+power,jsportsci,Journal of Sports Sciences,2026.2698222
+power,jsportsci,Journal of Sports Sciences,2026.2698232
+power,jsportsci,Journal of Sports Sciences,2026.2703346
+power,jsportsci,Journal of Sports Sciences,2026.2703352
+power,jsportsci,Journal of Sports Sciences,2026.2705698
+power,jsportsci,Journal of Sports Sciences,2026.2705717
+power,jsportsci,Journal of Sports Sciences,2026.2712805
+power,jsportsci,Journal of Sports Sciences,2026.2713905
+power,jsportsci,Journal of Sports Sciences,2026.2717034
+power,jsportsci,Journal of Sports Sciences,2026.2718641
+power,jsportsci,Journal of Sports Sciences,2026.2720309
+power,jsportsci,Journal of Sports Sciences,2026.2733957
+power,jsportsci,Journal of Sports Sciences,2026.2741475
+power,jsportsci,Journal of Sports Sciences,2026.2741487
+power,jsportsci,Journal of Sports Sciences,2026.2741752
+power,jsportsci,Journal of Sports Sciences,2026.2741767
+power,jsportsci,Journal of Sports Sciences,2026.2743314
+power,jsportsci,Journal of Sports Sciences,2026.2745280
+power,jsportsci,Journal of Sports Sciences,2026.2750646
+power,jsportsci,Journal of Sports Sciences,2026.2754652
+power,jsportsci,Journal of Sports Sciences,2026.2760586
+power,jsportsci,Journal of Sports Sciences,2026.2763159
+power,medrxiv,medRxiv (preprints),2025.02.18.25322458v5
+power,medrxiv,medRxiv (preprints),2025.03.10.25323686v6
+power,medrxiv,medRxiv (preprints),2026.05.03.26352317v2
+power,medrxiv,medRxiv (preprints),2026.08.13.26360300v3
+power,medrxiv,medRxiv (preprints),2026.09.22.26363654v2
+power,medrxiv,medRxiv (preprints),2026.09.28.26364154v2
+power,medrxiv,medRxiv (preprints),2026.10.21.26366170v1
+power,medrxiv,medRxiv (preprints),2026.10.23.26366099v2
+power,medrxiv,medRxiv (preprints),2026.10.28.26366706v1
+power,medrxiv,medRxiv (preprints),2026.10.29.26366871v1
+power,medrxiv,medRxiv (preprints),2026.11.11.26367836v1
+power,medrxiv,medRxiv (preprints),2026.11.14.26368035v1
+power,medrxiv,medRxiv (preprints),2026.11.14.26368080v1
+power,medrxiv,medRxiv (preprints),2026.11.15.26367999v1
+power,medrxiv,medRxiv (preprints),2026.11.17.26368313v1
+power,medrxiv,medRxiv (preprints),2026.11.24.26368824v1
+power,medrxiv,medRxiv (preprints),2026.11.26.26369074v1
+power,medrxiv,medRxiv (preprints),2026.12.01.26369406v1
+power,medrxiv,medRxiv (preprints),2026.12.02.26369488v1
+power,medrxiv,medRxiv (preprints),2026.12.03.26368889v1
+power,medrxiv,medRxiv (preprints),2026.12.09.26370073v1
+power,medrxiv,medRxiv (preprints),2026.12.11.26370216v1
+power,medrxiv,medRxiv (preprints),2026.12.13.26369819v1
+power,medrxiv,medRxiv (preprints),2026.12.15.26370551v1
+power,medrxiv,medRxiv (preprints),2026.12.17.26370237v1
+power,medrxiv,medRxiv (preprints),2026.12.17.26370773v1
+power,medrxiv,medRxiv (preprints),2026.12.18.26370173v1
+power,metaarxiv,MetaArXiv (preprints),8cws4_v1
+power,metaarxiv,MetaArXiv (preprints),9tnr8_v3
+power,metaarxiv,MetaArXiv (preprints),d7sqr_v3
+power,metaarxiv,MetaArXiv (preprints),dntmq_v1
+power,metaarxiv,MetaArXiv (preprints),gws7h_v1
+power,metaarxiv,MetaArXiv (preprints),qf9ze_v1
+power,metaarxiv,MetaArXiv (preprints),ruw7p_v4
+power,metaarxiv,MetaArXiv (preprints),vgyed_v2
+power,metaarxiv,MetaArXiv (preprints),x7n9h_v1
+power,openmind,Open Mind,openmind.opmia00019
+power,openmind,Open Mind,openmind.opmia00038
+power,openmind,Open Mind,openmind.opmia00047
+power,openmind,Open Mind,openmind.opmia00063
+power,openmind,Open Mind,openmind.opmia00085
+power,openmind,Open Mind,openmind.opmia00086
+power,openmind,Open Mind,openmind.opmia00112
+power,openmind,Open Mind,openmind.opmia00126
+power,openmind,Open Mind,openmind.opmia00138
+power,openmind,Open Mind,openmind.opmia00141
+power,openmind,Open Mind,openmind.opmia00142
+power,openmind,Open Mind,openmind.opmia00146
+power,openmind,Open Mind,openmind.opmia00166
+power,openmind,Open Mind,openmind.opmia00171
+power,openmind,Open Mind,openmind.opmia00184
+power,openmind,Open Mind,openmind.opmia00190
+power,openmind,Open Mind,openmind.opmia00194
+power,openmind,Open Mind,openmind.opmia19
+power,openmind,Open Mind,openmind.opmia20
+power,openmind,Open Mind,openmind.opmia254
+power,openmind,Open Mind,openmind.opmia31
+power,openmind,Open Mind,openmind.opmia321
+power,openmind,Open Mind,openmind.opmia342
+power,openmind,Open Mind,openmind.opmia348
+power,psyarxiv,PsyArXiv (preprints),23ebq_v2
+power,psyarxiv,PsyArXiv (preprints),23w84_v2
+power,psyarxiv,PsyArXiv (preprints),27atx_v5
+power,psyarxiv,PsyArXiv (preprints),2gwps_v3
+power,psyarxiv,PsyArXiv (preprints),2rt8v_v2
+power,psyarxiv,PsyArXiv (preprints),2rzfn_v1
+power,psyarxiv,PsyArXiv (preprints),367dn_v1
+power,psyarxiv,PsyArXiv (preprints),3vt2p_v1
+power,psyarxiv,PsyArXiv (preprints),3x9wx_v1
+power,psyarxiv,PsyArXiv (preprints),3zjnu_v1
+power,psyarxiv,PsyArXiv (preprints),4gcdb_v1
+power,psyarxiv,PsyArXiv (preprints),4mrbg_v3
+power,psyarxiv,PsyArXiv (preprints),4xez7_v2
+power,psyarxiv,PsyArXiv (preprints),546hc_v1
+power,psyarxiv,PsyArXiv (preprints),56fbt_v1
+power,psyarxiv,PsyArXiv (preprints),5b6nz_v1
+power,psyarxiv,PsyArXiv (preprints),5cx93_v2
+power,psyarxiv,PsyArXiv (preprints),5emjq_v3
+power,psyarxiv,PsyArXiv (preprints),5snc8_v4
+power,psyarxiv,PsyArXiv (preprints),5tfwc_v1
+power,psyarxiv,PsyArXiv (preprints),5u7sy_v3
+power,psyarxiv,PsyArXiv (preprints),5v7y3_v1
+power,psyarxiv,PsyArXiv (preprints),5w8tp_v1
+power,psyarxiv,PsyArXiv (preprints),5x8cp_v1
+power,psyarxiv,PsyArXiv (preprints),5xvr8_v1
+power,psyarxiv,PsyArXiv (preprints),5yzqx_v1
+power,psyarxiv,PsyArXiv (preprints),5zqy7_v1
+power,psyarxiv,PsyArXiv (preprints),6knw5_v1
+power,psyarxiv,PsyArXiv (preprints),6rjt9_v1
+power,psyarxiv,PsyArXiv (preprints),6rmcg_v1
+power,psyarxiv,PsyArXiv (preprints),6x3wd_v1
+power,psyarxiv,PsyArXiv (preprints),752we_v5
+power,psyarxiv,PsyArXiv (preprints),78rwt_v1
+power,psyarxiv,PsyArXiv (preprints),7gm5f_v1
+power,psyarxiv,PsyArXiv (preprints),7jrqm_v1
+power,psyarxiv,PsyArXiv (preprints),7km8r_v1
+power,psyarxiv,PsyArXiv (preprints),7nytd_v1
+power,psyarxiv,PsyArXiv (preprints),7pkqm_v8
+power,psyarxiv,PsyArXiv (preprints),7rqps_v3
+power,psyarxiv,PsyArXiv (preprints),7trvs_v1
+power,psyarxiv,PsyArXiv (preprints),7ukxm_v2
+power,psyarxiv,PsyArXiv (preprints),83ch4_v2
+power,psyarxiv,PsyArXiv (preprints),86ef9_v2
+power,psyarxiv,PsyArXiv (preprints),8j7n2_v2
+power,psyarxiv,PsyArXiv (preprints),8mhf6_v2
+power,psyarxiv,PsyArXiv (preprints),8sbpu_v2
+power,psyarxiv,PsyArXiv (preprints),8wpzt_v1
+power,psyarxiv,PsyArXiv (preprints),96n4c_v1
+power,psyarxiv,PsyArXiv (preprints),98mxc_v2
+power,psyarxiv,PsyArXiv (preprints),9akny_v1
+power,psyarxiv,PsyArXiv (preprints),9m5nu_v1
+power,psyarxiv,PsyArXiv (preprints),9msby_v3
+power,psyarxiv,PsyArXiv (preprints),9ru45_v3
+power,psyarxiv,PsyArXiv (preprints),9w7gx_v1
+power,psyarxiv,PsyArXiv (preprints),9xkkj_v1
+power,psyarxiv,PsyArXiv (preprints),a6j89_v2
+power,psyarxiv,PsyArXiv (preprints),acwsy_v1
+power,psyarxiv,PsyArXiv (preprints),amxn5_v1
+power,psyarxiv,PsyArXiv (preprints),b3qt9_v3
+power,psyarxiv,PsyArXiv (preprints),bmkqh_v4
+power,psyarxiv,PsyArXiv (preprints),cepxv_v1
+power,psyarxiv,PsyArXiv (preprints),cgefs_v1
+power,psyarxiv,PsyArXiv (preprints),ch7ye_v1
+power,psyarxiv,PsyArXiv (preprints),ck2r5_v4
+power,psyarxiv,PsyArXiv (preprints),d6vmp_v2
+power,psyarxiv,PsyArXiv (preprints),dns8c_v1
+power,psyarxiv,PsyArXiv (preprints),dpe2s_v2
+power,psyarxiv,PsyArXiv (preprints),dpe7u_v2
+power,psyarxiv,PsyArXiv (preprints),dqm3g_v1
+power,psyarxiv,PsyArXiv (preprints),dv9bk_v1
+power,psyarxiv,PsyArXiv (preprints),dzmav_v2
+power,psyarxiv,PsyArXiv (preprints),e5kyw_v1
+power,psyarxiv,PsyArXiv (preprints),eh5np_v4
+power,psyarxiv,PsyArXiv (preprints),ek2fd_v1
+power,psyarxiv,PsyArXiv (preprints),eu8qf_v5
+power,psyarxiv,PsyArXiv (preprints),exapk_v1
+power,psyarxiv,PsyArXiv (preprints),f2kj9_v1
+power,psyarxiv,PsyArXiv (preprints),f7c6q_v2
+power,psyarxiv,PsyArXiv (preprints),f8pny_v1
+power,psyarxiv,PsyArXiv (preprints),fcagz_v1
+power,psyarxiv,PsyArXiv (preprints),fjdn6_v4
+power,psyarxiv,PsyArXiv (preprints),fqgbe_v1
+power,psyarxiv,PsyArXiv (preprints),fs52k_v1
+power,psyarxiv,PsyArXiv (preprints),fvj7w_v1
+power,psyarxiv,PsyArXiv (preprints),g3rn8_v1
+power,psyarxiv,PsyArXiv (preprints),g69hx_v1
+power,psyarxiv,PsyArXiv (preprints),g6zqh_v2
+power,psyarxiv,PsyArXiv (preprints),gfu49_v1
+power,psyarxiv,PsyArXiv (preprints),gh64y_v1
+power,psyarxiv,PsyArXiv (preprints),gqxn3_v1
+power,psyarxiv,PsyArXiv (preprints),gt4kc_v1
+power,psyarxiv,PsyArXiv (preprints),gwhzv_v2
+power,psyarxiv,PsyArXiv (preprints),gwnav_v1
+power,psyarxiv,PsyArXiv (preprints),gwvse_v2
+power,psyarxiv,PsyArXiv (preprints),gzp7r_v1
+power,psyarxiv,PsyArXiv (preprints),h35ej_v2
+power,psyarxiv,PsyArXiv (preprints),h38cp_v3
+power,psyarxiv,PsyArXiv (preprints),h3a9e_v1
+power,psyarxiv,PsyArXiv (preprints),h4g35_v2
+power,psyarxiv,PsyArXiv (preprints),hkr8t_v1
+power,psyarxiv,PsyArXiv (preprints),hpr4a_v1
+power,psyarxiv,PsyArXiv (preprints),hxngm_v3
+power,psyarxiv,PsyArXiv (preprints),hyx9a_v2
+power,psyarxiv,PsyArXiv (preprints),j3qy2_v1
+power,psyarxiv,PsyArXiv (preprints),jdp3n_v3
+power,psyarxiv,PsyArXiv (preprints),jdvcp_v1
+power,psyarxiv,PsyArXiv (preprints),je35k_v1
+power,psyarxiv,PsyArXiv (preprints),jfpgu_v3
+power,psyarxiv,PsyArXiv (preprints),jnpgc_v2
+power,psyarxiv,PsyArXiv (preprints),jzkdc_v1
+power,psyarxiv,PsyArXiv (preprints),k25aj_v2
+power,psyarxiv,PsyArXiv (preprints),k7yzm_v1
+power,psyarxiv,PsyArXiv (preprints),k9bx3_v1
+power,psyarxiv,PsyArXiv (preprints),kbxdq_v1
+power,psyarxiv,PsyArXiv (preprints),kd4q9_v1
+power,psyarxiv,PsyArXiv (preprints),ke6jq_v1
+power,psyarxiv,PsyArXiv (preprints),kfnpb_v3
+power,psyarxiv,PsyArXiv (preprints),kp63w_v3
+power,psyarxiv,PsyArXiv (preprints),kr34g_v1
+power,psyarxiv,PsyArXiv (preprints),kv5z9_v1
+power,psyarxiv,PsyArXiv (preprints),kz9ma_v2
+power,psyarxiv,PsyArXiv (preprints),kzsmp_v1
+power,psyarxiv,PsyArXiv (preprints),mcn2z_v5
+power,psyarxiv,PsyArXiv (preprints),mdsbh_v2
+power,psyarxiv,PsyArXiv (preprints),me6w2_v1
+power,psyarxiv,PsyArXiv (preprints),mgfqy_v3
+power,psyarxiv,PsyArXiv (preprints),mkqct_v1
+power,psyarxiv,PsyArXiv (preprints),ms39n_v2
+power,psyarxiv,PsyArXiv (preprints),mtkxx_v1
+power,psyarxiv,PsyArXiv (preprints),mvqtc_v1
+power,psyarxiv,PsyArXiv (preprints),myk4s_v1
+power,psyarxiv,PsyArXiv (preprints),myk4s_v2
+power,psyarxiv,PsyArXiv (preprints),myspr_v1
+power,psyarxiv,PsyArXiv (preprints),n25zj_v1
+power,psyarxiv,PsyArXiv (preprints),n28jr_v1
+power,psyarxiv,PsyArXiv (preprints),nkbu9_v1
+power,psyarxiv,PsyArXiv (preprints),np2ty_v3
+power,psyarxiv,PsyArXiv (preprints),nrtd6_v1
+power,psyarxiv,PsyArXiv (preprints),nstqa_v2
+power,psyarxiv,PsyArXiv (preprints),nue8d_v1
+power,psyarxiv,PsyArXiv (preprints),nwz9q_v8
+power,psyarxiv,PsyArXiv (preprints),p2qsm_v1
+power,psyarxiv,PsyArXiv (preprints),p49ba_v1
+power,psyarxiv,PsyArXiv (preprints),p4m29_v3
+power,psyarxiv,PsyArXiv (preprints),p8mns_v1
+power,psyarxiv,PsyArXiv (preprints),pbnwx_v2
+power,psyarxiv,PsyArXiv (preprints),pn6s9_v1
+power,psyarxiv,PsyArXiv (preprints),pr58q_v2
+power,psyarxiv,PsyArXiv (preprints),pxsv8_v1
+power,psyarxiv,PsyArXiv (preprints),q2t3n_v1
+power,psyarxiv,PsyArXiv (preprints),q4s3g_v1
+power,psyarxiv,PsyArXiv (preprints),q58nh_v2
+power,psyarxiv,PsyArXiv (preprints),q7exw_v3
+power,psyarxiv,PsyArXiv (preprints),r2gfw_v1
+power,psyarxiv,PsyArXiv (preprints),r5ds3_v1
+power,psyarxiv,PsyArXiv (preprints),rh6ne_v2
+power,psyarxiv,PsyArXiv (preprints),rhczp_v2
+power,psyarxiv,PsyArXiv (preprints),rz9e6_v1
+power,psyarxiv,PsyArXiv (preprints),sc7nk_v1
+power,psyarxiv,PsyArXiv (preprints),sjfvx_v1
+power,psyarxiv,PsyArXiv (preprints),stfkp_v2
+power,psyarxiv,PsyArXiv (preprints),sv3kf_v3
+power,psyarxiv,PsyArXiv (preprints),swmp3_v1
+power,psyarxiv,PsyArXiv (preprints),tcemv_v1
+power,psyarxiv,PsyArXiv (preprints),te9r4_v2
+power,psyarxiv,PsyArXiv (preprints),ubwae_v3
+power,psyarxiv,PsyArXiv (preprints),uhdjn_v2
+power,psyarxiv,PsyArXiv (preprints),uhmdw_v1
+power,psyarxiv,PsyArXiv (preprints),ukw6t_v1
+power,psyarxiv,PsyArXiv (preprints),v4egu_v1
+power,psyarxiv,PsyArXiv (preprints),v674w_v4
+power,psyarxiv,PsyArXiv (preprints),v7bt5_v1
+power,psyarxiv,PsyArXiv (preprints),v7fdc_v5
+power,psyarxiv,PsyArXiv (preprints),v96hn_v1
+power,psyarxiv,PsyArXiv (preprints),ve79d_v1
+power,psyarxiv,PsyArXiv (preprints),vggr9_v1
+power,psyarxiv,PsyArXiv (preprints),vh4pc_v2
+power,psyarxiv,PsyArXiv (preprints),vkpze_v2
+power,psyarxiv,PsyArXiv (preprints),w24eb_v2
+power,psyarxiv,PsyArXiv (preprints),wh8nz_v1
+power,psyarxiv,PsyArXiv (preprints),wy3eq_v1
+power,psyarxiv,PsyArXiv (preprints),x3wf2_v2
+power,psyarxiv,PsyArXiv (preprints),xb2gd_v2
+power,psyarxiv,PsyArXiv (preprints),xg8zs_v2
+power,psyarxiv,PsyArXiv (preprints),xn6dq_v1
+power,psyarxiv,PsyArXiv (preprints),xnpbj_v3
+power,psyarxiv,PsyArXiv (preprints),yb5v8_v1
+power,psyarxiv,PsyArXiv (preprints),ybnp8_v1
+power,psyarxiv,PsyArXiv (preprints),yg9gq_v1
+power,psyarxiv,PsyArXiv (preprints),yk4xb_v6
+power,psyarxiv,PsyArXiv (preprints),yrxwd_v1
+power,psyarxiv,PsyArXiv (preprints),z5p5x_v1
+power,psyarxiv,PsyArXiv (preprints),zacnu_v8
+power,psyarxiv,PsyArXiv (preprints),zevgn_v1
+power,psyarxiv,PsyArXiv (preprints),zgxfr_v1
+power,psyarxiv,PsyArXiv (preprints),zhbsy_v1
+power,psyarxiv,PsyArXiv (preprints),zhysx_v1
+power,psyarxiv,PsyArXiv (preprints),zmuf5_v1
+power,psyarxiv,PsyArXiv (preprints),zmvk6_v1
+power,psyarxiv,PsyArXiv (preprints),zu9ap_v3
+power,psyarxiv,PsyArXiv (preprints),zy6ew_v1
+power,psychsci,Psychological Science,0956797613504302
+power,psychsci,Psychological Science,0956797613514451
+power,psychsci,Psychological Science,0956797613516010
+power,psychsci,Psychological Science,0956797614526415
+power,psychsci,Psychological Science,0956797614531148
+power,psychsci,Psychological Science,0956797614538842
+power,psychsci,Psychological Science,0956797614544511
+power,psychsci,Psychological Science,0956797614545132
+power,psychsci,Psychological Science,0956797614548725
+power,psychsci,Psychological Science,0956797614553945
+power,psychsci,Psychological Science,0956797614559285
+power,psychsci,Psychological Science,0956797614566657
+power,psychsci,Psychological Science,0956797614567341
+power,psychsci,Psychological Science,0956797614567509
+power,psychsci,Psychological Science,0956797615571018
+power,psychsci,Psychological Science,0956797615572909
+power,psychsci,Psychological Science,0956797615578122
+power,psychsci,Psychological Science,0956797615583071
+power,psychsci,Psychological Science,0956797615586979
+power,psychsci,Psychological Science,0956797615588195
+power,psychsci,Psychological Science,0956797615595607
+power,psychsci,Psychological Science,0956797615602471
+power,psychsci,Psychological Science,0956797615616374
+power,psychsci,Psychological Science,0956797615623770
+power,psychsci,Psychological Science,0956797615624029
+power,psychsci,Psychological Science,0956797615627426
+power,psychsci,Psychological Science,0956797616632231
+power,psychsci,Psychological Science,0956797616647519
+power,psychsci,Psychological Science,0956797616650300
+power,psychsci,Psychological Science,0956797616654677
+power,psychsci,Psychological Science,0956797616654911
+power,psychsci,Psychological Science,0956797616658563
+power,psychsci,Psychological Science,0956797616660292
+power,psychsci,Psychological Science,0956797616667721
+power,psychsci,Psychological Science,0956797616668557
+power,psychsci,Psychological Science,0956797616669086
+power,psychsci,Psychological Science,0956797616669947
+power,psychsci,Psychological Science,0956797616676600
+power,psychsci,Psychological Science,0956797616678930
+power,psychsci,Psychological Science,0956797616681296
+power,psychsci,Psychological Science,0956797616686862
+power,psychsci,Psychological Science,0956797616687812
+power,psychsci,Psychological Science,0956797616688885
+power,psychsci,Psychological Science,0956797616689369
+power,psychsci,Psychological Science,0956797617693004
+power,psychsci,Psychological Science,0956797617693005
+power,psychsci,Psychological Science,0956797617694863
+power,psychsci,Psychological Science,0956797617695099
+power,psychsci,Psychological Science,0956797617697700
+power,psychsci,Psychological Science,0956797617702698
+power,psychsci,Psychological Science,0956797617706394
+power,psychsci,Psychological Science,0956797617709594
+power,psychsci,Psychological Science,0956797617723724
+power,psychsci,Psychological Science,0956797617730595
+power,psychsci,Psychological Science,0956797617730892
+power,psychsci,Psychological Science,0956797617733829
+power,psychsci,Psychological Science,0956797617736386
+power,psychsci,Psychological Science,0956797617737871
+power,psychsci,Psychological Science,0956797617741107
+power,psychsci,Psychological Science,0956797617742159
+power,psychsci,Psychological Science,0956797617744797
+power,psychsci,Psychological Science,0956797617746749
+power,psychsci,Psychological Science,0956797617747367
+power,psychsci,Psychological Science,0956797617752641
+power,psychsci,Psychological Science,0956797617754219
+power,psychsci,Psychological Science,0956797618774253
+power,psychsci,Psychological Science,0956797618788882
+power,psychsci,Psychological Science,0956797618795472
+power,psychsci,Psychological Science,0956797618808470
+power,psychsci,Psychological Science,0956797618815482
+power,psychsci,Psychological Science,0956797618818481
+power,psychsci,Psychological Science,0956797619827529
+power,psychsci,Psychological Science,0956797619829688
+power,psychsci,Psychological Science,0956797619830384
+power,psychsci,Psychological Science,0956797619830633
+power,psychsci,Psychological Science,0956797619830649
+power,psychsci,Psychological Science,0956797619831612
+power,psychsci,Psychological Science,0956797619835462
+power,psychsci,Psychological Science,0956797619841264
+power,psychsci,Psychological Science,0956797619842191
+power,psychsci,Psychological Science,0956797619844270
+power,psychsci,Psychological Science,0956797619847989
+power,psychsci,Psychological Science,0956797619848351
+power,psychsci,Psychological Science,0956797619854706
+power,psychsci,Psychological Science,0956797619855382
+power,psychsci,Psychological Science,0956797619856844
+power,psychsci,Psychological Science,0956797619864601
+power,psychsci,Psychological Science,0956797619865183
+power,psychsci,Psychological Science,0956797619866625
+power,psychsci,Psychological Science,0956797619869337
+power,psychsci,Psychological Science,0956797619873344
+power,psychsci,Psychological Science,0956797619893062
+power,psychsci,Psychological Science,0956797619897588
+power,psychsci,Psychological Science,0956797619900336
+power,psychsci,Psychological Science,0956797620901766
+power,psychsci,Psychological Science,0956797620916705
+power,psychsci,Psychological Science,0956797620919673
+power,psychsci,Psychological Science,0956797620921517
+power,psychsci,Psychological Science,0956797620922476
+power,psychsci,Psychological Science,0956797620925039
+power,psychsci,Psychological Science,0956797620935584
+power,psychsci,Psychological Science,0956797620943835
+power,psychsci,Psychological Science,0956797620955209
+power,psychsci,Psychological Science,0956797620958638
+power,psychsci,Psychological Science,0956797620959006
+power,psychsci,Psychological Science,0956797620964422
+power,psychsci,Psychological Science,0956797620965519
+power,psychsci,Psychological Science,0956797620965536
+power,psychsci,Psychological Science,0956797620965541
+power,psychsci,Psychological Science,0956797620966785
+power,psychsci,Psychological Science,0956797620968526
+power,psychsci,Psychological Science,0956797620968532
+power,psychsci,Psychological Science,0956797620969170
+power,psychsci,Psychological Science,0956797620970551
+power,psychsci,Psychological Science,0956797620970561
+power,psychsci,Psychological Science,0956797620971654
+power,psychsci,Psychological Science,0956797620972367
+power,psychsci,Psychological Science,0956797620975785
+power,psychsci,Psychological Science,0956797620979149
+power,psychsci,Psychological Science,0956797620979965
+power,psychsci,Psychological Science,09567976211000308
+power,psychsci,Psychological Science,09567976211001316
+power,psychsci,Psychological Science,09567976211006432
+power,psychsci,Psychological Science,09567976211013801
+power,psychsci,Psychological Science,09567976211021854
+power,psychsci,Psychological Science,09567976211026981
+power,psychsci,Psychological Science,09567976211026982
+power,psychsci,Psychological Science,09567976211031208
+power,psychsci,Psychological Science,09567976211032231
+power,psychsci,Psychological Science,09567976211032663
+power,psychsci,Psychological Science,09567976211034502
+power,psychsci,Psychological Science,09567976211040495
+power,psychsci,Psychological Science,09567976211040745
+power,psychsci,Psychological Science,09567976211043428
+power,psychsci,Psychological Science,09567976211045929
+power,psychsci,Psychological Science,09567976211045935
+power,psychsci,Psychological Science,09567976211056635
+power,psychsci,Psychological Science,09567976211057507
+power,psychsci,Psychological Science,09567976211068070
+power,psychsci,Psychological Science,0956797621991140
+power,psychsci,Psychological Science,0956797621991552
+power,psychsci,Psychological Science,0956797621994214
+power,psychsci,Psychological Science,0956797621996668
+power,psychsci,Psychological Science,09567976221075303
+power,psychsci,Psychological Science,09567976221083543
+power,psychsci,Psychological Science,09567976221094036
+power,psychsci,Psychological Science,09567976221094630
+power,psychsci,Psychological Science,09567976221094863
+power,psychsci,Psychological Science,09567976221097499
+power,psychsci,Psychological Science,09567976221109134
+power,psychsci,Psychological Science,09567976221124951
+power,psychsci,Psychological Science,09567976221129533
+power,psychsci,Psychological Science,09567976231156793
+power,psychsci,Psychological Science,09567976231158292
+power,psychsci,Psychological Science,09567976231170560
+power,psychsci,Psychological Science,09567976231188107
+power,psychsci,Psychological Science,09567976231199440
+power,psychsci,Psychological Science,09567976231201624
+power,psychsci,Psychological Science,09567976231217416
+power,psychsci,Psychological Science,09567976231217420
+power,psychsci,Psychological Science,09567976231223416
+power,psychsci,Psychological Science,09567976241231571
+power,psychsci,Psychological Science,09567976241236162
+power,psychsci,Psychological Science,09567976241237700
+power,psychsci,Psychological Science,09567976241240424
+power,psychsci,Psychological Science,09567976241246552
+power,psychsci,Psychological Science,09567976241246709
+power,psychsci,Psychological Science,09567976241251741
+power,psychsci,Psychological Science,09567976241254037
+power,psychsci,Psychological Science,09567976241257443
+power,psychsci,Psychological Science,09567976241258146
+power,psychsci,Psychological Science,09567976241268630
+power,psychsci,Psychological Science,09567976241286865
+power,psychsci,Psychological Science,09567976241287735
+power,psychsci,Psychological Science,09567976251315679
+power,psychsci,Psychological Science,09567976251315689
+power,psychsci,Psychological Science,09567976251325518
+power,psychsci,Psychological Science,09567976251331040
+power,psychsci,Psychological Science,09567976251331042
+power,psychsci,Psychological Science,09567976251344549
+power,psychsci,Psychological Science,09567976251396084
+power,psychsci,Psychological Science,09567976261417245
+power,psychsci,Psychological Science,09567976261418946
+power,psychsci,Psychological Science,09567976261434113
+power,psychsci,Psychological Science,09567976261436988
+power,psychsci,Psychological Science,09567976261453813
+power,psychsci,Psychological Science,09567976261453926
+power,psychsci,Psychological Science,09567976261458988
+power,psychsci,Psychological Science,09567976261462874
+power,psychsci,Psychological Science,09567976261498023
+power,socarxiv,SocArXiv (preprints),6q2hf_v1
+power,socarxiv,SocArXiv (preprints),9cek4_v1
+power,socarxiv,SocArXiv (preprints),ecdar_v3
+power,socarxiv,SocArXiv (preprints),hns7z_v1
+power,socarxiv,SocArXiv (preprints),t5m4k_v2
+power,socarxiv,SocArXiv (preprints),vpeuh_v1
+power,socarxiv,SocArXiv (preprints),w2aqp_v1
+power,sportrxiv,SportRxiv (preprints),1001_v1
+power,sportrxiv,SportRxiv (preprints),1020_v2
+power,sportrxiv,SportRxiv (preprints),1036_v1
+power,sportrxiv,SportRxiv (preprints),813_v1
+power,sportrxiv,SportRxiv (preprints),937_v1
+power,sportrxiv,SportRxiv (preprints),938_v1
+power,sportrxiv,SportRxiv (preprints),988_v1
